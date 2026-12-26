@@ -8,11 +8,18 @@ venv/
 
 # Environment Variables & Secrets
 .env
+.env.*
+!.env.example
 
 # IDE Files
 .vscode/
 .idea/
 *.swp
+
+# Database backups and dumps
+*.sql.dump
+*.dump
+*.bak
 
 # Local Spatial / Data Files (GeoTIFFs, Shapefiles, SQLite dumps)
 data/
