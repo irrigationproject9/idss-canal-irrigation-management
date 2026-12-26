@@ -47,3 +47,14 @@ def get_db():
         yield db
     finally:
         db.close()
+
+def init_db():
+    """
+    Create database tables that do not already exist.
+
+    Safe to call repeatedly. This does not replace migrations
+    when existing table structures need to change.
+    """
+    from app import models  # noqa: F401
+
+    Base.metadata.create_all(bind=engine)

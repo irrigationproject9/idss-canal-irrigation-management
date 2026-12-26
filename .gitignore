@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 env/
 venv/
+tests/
 
 # Environment Variables & Secrets
 .env
