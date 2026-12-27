@@ -207,6 +207,11 @@ def parse_aoi(
         .iloc[0]
     )
 
+    # Remove Z coordinates because AOI storage uses 2D geometry.
+    from shapely import force_2d
+
+    normalized = force_2d(normalized)
+
     if not normalized.is_valid or normalized.is_empty:
         raise ValueError(
             "Normalized AOI geometry is empty or invalid."
