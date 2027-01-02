@@ -5,12 +5,15 @@ import sqlalchemy
 from sqlalchemy import text
 
 from app.database import engine
+from app.api.aoi import router as aoi_router
 
 app = FastAPI(
     title="IDSS Canal Irrigation Backend",
     version="1.0.0",
     description="Intelligent Decision Support System for Canal Irrigation Management"
 )
+
+app.include_router(aoi_router)
 
 @app.get("/health", tags=["Health Check"])
 def health_check():
