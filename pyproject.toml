@@ -21,6 +21,7 @@ dependencies = [
     "geoalchemy2>=0.21.0",
     "pyogrio>=0.13.0",
     "python-multipart>=0.0.37",
+    "pystac-client>=0.9.1",
 ]
 
 [project.scripts]
