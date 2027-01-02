@@ -20,6 +20,7 @@ dependencies = [
     "transformers>=4.36.0",
     "geoalchemy2>=0.21.0",
     "pyogrio>=0.13.0",
+    "python-multipart>=0.0.37",
 ]
 
 [project.scripts]
@@ -34,5 +35,6 @@ packages = ["app", "src/idss_canal_irrigation_management"]
 
 [dependency-groups]
 dev = [
+    "httpx>=0.29.0",
     "pytest>=9.2.0",
 ]
